@@ -112,8 +112,8 @@ jobs:
         if: matrix.variant != 'vanilla'
         run: |
           cd "$KERNEL_SOURCE"
-          NOVA_REF=main
-          NOVA_URL=https://codeberg.org/zako_nya/SukiSU.git
+          NOVA_REF=builtin
+          NOVA_URL=https://github.com/SukiSU-Nova/SukiSU-Nova.git
           echo "Nova source: $NOVA_URL @ $NOVA_REF"
           git clone --depth 1 -b "$NOVA_REF" -q "$NOVA_URL" KernelSU
           sed -i "s|ccflags-y += -DKSU_VERSION=\$(KSU_VERSION)|ccflags-y += -DKSU_VERSION=35189|" KernelSU/kernel/Makefile

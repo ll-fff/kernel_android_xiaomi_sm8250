@@ -13,7 +13,7 @@ index 19f89c0..1ae37f7 100644
  DEFINE_MUTEX(system_transition_mutex);
  
  /*
-@@ -312,6 +316,13 @@ SYSCALL_DEFINE4(reboot, int, magic1, int, magic2, unsigned int, cmd,
+@@ -312,5 +316,13 @@ SYSCALL_DEFINE4(reboot, int, magic1, int, magic2, unsigned int, cmd,
  	char buffer[256];
  	int ret = 0;
  
@@ -28,3 +28,4 @@ index 19f89c0..1ae37f7 100644
  	/* We only trust the superuser with rebooting the system. */
  	if (!ns_capable(pid_ns->user_ns, CAP_SYS_BOOT))
  		return -EPERM;
+   

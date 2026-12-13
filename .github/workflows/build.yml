@@ -112,7 +112,7 @@ jobs:
         if: matrix.variant != 'vanilla'
         run: |
           cd "$KERNEL_SOURCE"
-          NOVA_REF=builtin
+          NOVA_REF=main
           NOVA_URL=https://codeberg.org/zako_nya/SukiSU.git
           echo "Nova source: $NOVA_URL @ $NOVA_REF"
           git clone --depth 1 -b "$NOVA_REF" -q "$NOVA_URL" KernelSU
